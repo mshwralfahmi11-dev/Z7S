@@ -1,0 +1,16 @@
+-- زر الاختفاء (Invisible) لـ Roblox
+local ScreenGui = Instance.new("ScreenGui")
+local Frame = Instance.new("Frame")
+local Button = Instance.new("TextButton")
+
+-- ضع الواجهة في CoreGui
+ScreenGui.Parent = game.CoreGui
+
+-- إعداد الإطار (Frame)
+Frame.Parent = ScreenGui
+Frame.Size = UDim2.new(0, 200, 0, 100)
+Frame.Position = UDim2.new(0.1, 0, 0.3, 0)
+
+-- إعداد الزر
+Button.Parent = Frame
+Button.Size = UDim2.new
